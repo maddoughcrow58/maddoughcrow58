@@ -1,6 +1,6 @@
-# Hi — I'm maddoughcrow58 👋
+# Hi — I'm Lena Saputra 👋
 
-Making software that is fast, simple, and pleasant to use — fewer dependencies, fewer surprises. Based in Jember.
+Making software that is fast, simple, and pleasant to use — fewer dependencies, fewer surprises. Based in Jember, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Making software that is fast, simple, and pleasant to use — fewer dependencies
         <li>🤔 Thinking about web performance and accessible interfaces</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/PHP-e5e7eb?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/Laravel-e5e7eb?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/MySQL-e5e7eb?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/Livewire-e5e7eb?style=for-the-badge&logoColor=white" alt="Livewire" />
+        <img src="https://img.shields.io/badge/Python-579dd7?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-579dd7?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/SQLModel-579dd7?style=for-the-badge&logoColor=white" alt="SQLModel" />
+        <img src="https://img.shields.io/badge/uvicorn-579dd7?style=for-the-badge&logoColor=white" alt="uvicorn" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Making software that is fast, simple, and pleasant to use — fewer dependencies
 
 **Currently**
 
-- ✍️ writing notes I will thank myself for
-- 🐳 keeping containers small
-- 🎯 one feature, one week
+- 🍜 hunting for the best noodles nearby
+- 📚 skimming the changelog of a new version
+- 🐛 bisecting a regression
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/maddoughcrow58?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/maddoughcrow58"><img src="https://img.shields.io/badge/GitHub-@maddoughcrow58-e5e7eb?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/maddoughcrow58"><img src="https://img.shields.io/badge/GitHub-@maddoughcrow58-579dd7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Good to have you here — say hi if something here is useful to you.</sub>
